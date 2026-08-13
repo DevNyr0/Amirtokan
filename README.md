@@ -19,8 +19,3 @@
 </div>
 
 <br />
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FACC15&center=true&vCenter=true&width=500&lines=nyr0_+on+Discord%2C+X+%26+Roblox" alt="Typing SVG" />
-</p>
-<br />

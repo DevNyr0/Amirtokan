@@ -14,7 +14,7 @@
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.roblox.com/users/7672804967/profile">
-    <img src="https://img.shields.io/badge/Roblox-Profile-00B8FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox" />
+    <img src="https://img.shields.io/badge/Roblox-nyroLua-00B8FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox" />
   </a>
 </div>
 

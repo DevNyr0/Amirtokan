@@ -2,7 +2,6 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=FACC15&height=80&section=header&fontColor=FACC15" width="100%" />
 
   <h1>nyr0_</h1>
-  <p><strong>Discord • Roblox • X</strong></p>
 </div>
 
 <div align="center">
@@ -24,9 +23,4 @@
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=FACC15&center=true&vCenter=true&width=500&lines=nyr0_+on+Discord%2C+X+%26+Roblox" alt="Typing SVG" />
 </p>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nyr0dev&show_icons=true&theme=dark&title_color=FACC15&icon_color=FACC15&text_color=F5F5F5&bg_color=0d1117&hide_border=true" alt="GitHub Stats" />
-</div>
-
 <br />
